@@ -1,4 +1,4 @@
-# Week 4 – Connect Four Game with AI
+# Connect Four Game with AI
 
 A fully playable Connect Four game with Player vs Player and Player vs AI modes.
 
@@ -15,7 +15,7 @@ A fully playable Connect Four game with Player vs Player and Player vs AI modes.
 
 ## How to Run
 
-1. Open the `week4-connect-four` folder
+1. Open the `Connect-four` folder
 2. Double-click `index.html` to open in your browser
 3. Choose a game mode and start playing
 
